@@ -18,3 +18,8 @@ Kiberxavfsizlik asoslari, Linux, Networking, Python, Web Security va CTF bo‘yi
 8. CTF
 9. Blue Team
 10. Portfolio
+
+![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue?style=for-the-badge&logo=typescript)
+![Tailwind](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=for-the-badge&logo=tailwindcss)
+![Vite](https://img.shields.io/badge/Vite-5.4-purple?style=for-the-badge&logo=vite)
